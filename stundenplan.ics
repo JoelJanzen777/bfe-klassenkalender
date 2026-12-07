@@ -975,49 +975,53 @@ BEGIN:VEVENT
 SUMMARY:F. Hartig – vi1u
 DTSTART:20261124T063000Z
 DTEND:20261124T080000Z
-DTSTAMP:20261120T071118Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-11-24-stunde1@bfe-klassenkalender
-SEQUENCE:0
-DESCRIPTION:Hinweis laut Stundenplan:\nFUCH 414
-LAST-MODIFIED:20261120T071118Z
+SEQUENCE:1
+DESCRIPTION:Hinweis laut Stundenplan:\nJ. Fuchs 414
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 234
 X-BFE-COURSE:HARTvi1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpGVUNIIDQxNA==
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:F. Hartig – vi1u
 DTSTART:20261124T083000Z
 DTEND:20261124T100000Z
-DTSTAMP:20261120T071118Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-11-24-stunde2@bfe-klassenkalender
-SEQUENCE:0
-DESCRIPTION:Hinweis laut Stundenplan:\nFUCH 414
-LAST-MODIFIED:20261120T071118Z
+SEQUENCE:1
+DESCRIPTION:Hinweis laut Stundenplan:\nJ. Fuchs 414
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 234
 X-BFE-COURSE:HARTvi1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpGVUNIIDQxNA==
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:F. Hartig – vi1u
 DTSTART:20261124T103000Z
 DTEND:20261124T120000Z
-DTSTAMP:20261120T071118Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-11-24-stunde3@bfe-klassenkalender
-SEQUENCE:0
-DESCRIPTION:Hinweis laut Stundenplan:\nFUCH 414
-LAST-MODIFIED:20261120T071118Z
+SEQUENCE:1
+DESCRIPTION:Hinweis laut Stundenplan:\nJ. Fuchs 414
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 234
 X-BFE-COURSE:HARTvi1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpGVUNIIDQxNA==
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:F. Hartig – vi1u
 DTSTART:20261124T123000Z
 DTEND:20261124T140000Z
-DTSTAMP:20261120T071118Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-11-24-stunde4@bfe-klassenkalender
-SEQUENCE:0
-DESCRIPTION:Hinweis laut Stundenplan:\nFUCH 414
-LAST-MODIFIED:20261120T071118Z
+SEQUENCE:1
+DESCRIPTION:Hinweis laut Stundenplan:\nJ. Fuchs 414
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 234
 X-BFE-COURSE:HARTvi1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpGVUNIIDQxNA==
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RG PR2u
@@ -1034,53 +1038,65 @@ BEGIN:VEVENT
 SUMMARY:B. Triphan – Auftragsabwicklung
 DTSTART:20261125T063000Z
 DTEND:20261125T080000Z
-DTSTAMP:20261119T155346Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-11-25-stunde1@bfe-klassenkalender
-SEQUENCE:0
-DESCRIPTION:Hinweis laut Stundenplan:\nFUCH 414\n\nTageshinweis laut Plan 
- (keine eigene Veranstaltung):\nAuswertung
-LAST-MODIFIED:20261119T155347Z
+SEQUENCE:1
+DESCRIPTION:Hinweis laut Stundenplan:\nJ. Fuchs 414\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nAuswertung
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 235
 X-BFE-COURSE:TRIPaa-u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpGVUNIIDQxNAoKVGFnZXN
+ oaW53ZWlzIGxhdXQgUGxhbiAoa2VpbmUgZWlnZW5lIFZlcmFuc3RhbHR1bmcpOgpBdXN3ZXJ0d
+ W5n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:B. Triphan – Auftragsabwicklung
 DTSTART:20261125T083000Z
 DTEND:20261125T100000Z
-DTSTAMP:20261119T155346Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-11-25-stunde2@bfe-klassenkalender
-SEQUENCE:0
-DESCRIPTION:Hinweis laut Stundenplan:\nFUCH 414\n\nTageshinweis laut Plan 
- (keine eigene Veranstaltung):\nAuswertung
-LAST-MODIFIED:20261119T155347Z
+SEQUENCE:1
+DESCRIPTION:Hinweis laut Stundenplan:\nJ. Fuchs 414\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nAuswertung
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 235
 X-BFE-COURSE:TRIPaa-u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpGVUNIIDQxNAoKVGFnZXN
+ oaW53ZWlzIGxhdXQgUGxhbiAoa2VpbmUgZWlnZW5lIFZlcmFuc3RhbHR1bmcpOgpBdXN3ZXJ0d
+ W5n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:F. Hartig – vi1u
 DTSTART:20261125T103000Z
 DTEND:20261125T120000Z
-DTSTAMP:20261119T155346Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-11-25-stunde3@bfe-klassenkalender
-SEQUENCE:0
-DESCRIPTION:Hinweis laut Stundenplan:\nFUCH 414\n\nTageshinweis laut Plan 
- (keine eigene Veranstaltung):\nAuswertung
-LAST-MODIFIED:20261119T155347Z
+SEQUENCE:1
+DESCRIPTION:Hinweis laut Stundenplan:\nJ. Fuchs 414\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nAuswertung
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 234
 X-BFE-COURSE:HARTvi1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpGVUNIIDQxNAoKVGFnZXN
+ oaW53ZWlzIGxhdXQgUGxhbiAoa2VpbmUgZWlnZW5lIFZlcmFuc3RhbHR1bmcpOgpBdXN3ZXJ0d
+ W5n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:F. Hartig – vi1u
 DTSTART:20261125T123000Z
 DTEND:20261125T140000Z
-DTSTAMP:20261119T155346Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-11-25-stunde4@bfe-klassenkalender
-SEQUENCE:0
-DESCRIPTION:Hinweis laut Stundenplan:\nFUCH 414\n\nTageshinweis laut Plan 
- (keine eigene Veranstaltung):\nAuswertung
-LAST-MODIFIED:20261119T155347Z
+SEQUENCE:1
+DESCRIPTION:Hinweis laut Stundenplan:\nJ. Fuchs 414\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nAuswertung
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 234
 X-BFE-COURSE:HARTvi1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpGVUNIIDQxNAoKVGFnZXN
+ oaW53ZWlzIGxhdXQgUGxhbiAoa2VpbmUgZWlnZW5lIFZlcmFuc3RhbHR1bmcpOgpBdXN3ZXJ0d
+ W5n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:J. Fuchs – wb1u
@@ -1440,56 +1456,68 @@ BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261207T063000Z
 DTEND:20261207T080000Z
-DTSTAMP:20261207T064508Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-12-07-stunde1@bfe-klassenkalender
-SEQUENCE:2
-DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
-LAST-MODIFIED:20261207T064508Z
+SEQUENCE:3
+DESCRIPTION:Hinweis laut Stundenplan:\nG. Lienemann\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.d
+ e
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpMSUVOCgpUYWdlc2hpbnd
+ laXMgbGF1dCBQbGFuIChrZWluZSBlaWdlbmUgVmVyYW5zdGFsdHVuZyk6Ckhvc3BpdGF0aW9u
 X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261207T083000Z
 DTEND:20261207T100000Z
-DTSTAMP:20261207T064508Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-12-07-stunde2@bfe-klassenkalender
-SEQUENCE:2
-DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
-LAST-MODIFIED:20261207T064508Z
+SEQUENCE:3
+DESCRIPTION:Hinweis laut Stundenplan:\nG. Lienemann\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.d
+ e
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpMSUVOCgpUYWdlc2hpbnd
+ laXMgbGF1dCBQbGFuIChrZWluZSBlaWdlbmUgVmVyYW5zdGFsdHVuZyk6Ckhvc3BpdGF0aW9u
 X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261207T103000Z
 DTEND:20261207T120000Z
-DTSTAMP:20261207T064508Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-12-07-stunde3@bfe-klassenkalender
-SEQUENCE:2
-DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
-LAST-MODIFIED:20261207T064508Z
+SEQUENCE:3
+DESCRIPTION:Hinweis laut Stundenplan:\nG. Lienemann\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.d
+ e
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpMSUVOCgpUYWdlc2hpbnd
+ laXMgbGF1dCBQbGFuIChrZWluZSBlaWdlbmUgVmVyYW5zdGFsdHVuZyk6Ckhvc3BpdGF0aW9u
 X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261207T123000Z
 DTEND:20261207T140000Z
-DTSTAMP:20261207T064508Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-12-07-stunde4@bfe-klassenkalender
-SEQUENCE:2
-DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
-LAST-MODIFIED:20261207T064508Z
+SEQUENCE:3
+DESCRIPTION:Hinweis laut Stundenplan:\nG. Lienemann\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.d
+ e
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpMSUVOCgpUYWdlc2hpbnd
+ laXMgbGF1dCBQbGFuIChrZWluZSBlaWdlbmUgVmVyYW5zdGFsdHVuZyk6Ckhvc3BpdGF0aW9u
 X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
@@ -1592,56 +1620,68 @@ BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261210T063000Z
 DTEND:20261210T080000Z
-DTSTAMP:20261207T064508Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-12-10-stunde1@bfe-klassenkalender
-SEQUENCE:2
-DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
-LAST-MODIFIED:20261207T064508Z
+SEQUENCE:3
+DESCRIPTION:Hinweis laut Stundenplan:\nG. Lienemann\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.d
+ e
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpMSUVOCgpUYWdlc2hpbnd
+ laXMgbGF1dCBQbGFuIChrZWluZSBlaWdlbmUgVmVyYW5zdGFsdHVuZyk6Ckhvc3BpdGF0aW9u
 X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261210T083000Z
 DTEND:20261210T100000Z
-DTSTAMP:20261207T064508Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-12-10-stunde2@bfe-klassenkalender
-SEQUENCE:2
-DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
-LAST-MODIFIED:20261207T064508Z
+SEQUENCE:3
+DESCRIPTION:Hinweis laut Stundenplan:\nG. Lienemann\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.d
+ e
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpMSUVOCgpUYWdlc2hpbnd
+ laXMgbGF1dCBQbGFuIChrZWluZSBlaWdlbmUgVmVyYW5zdGFsdHVuZyk6Ckhvc3BpdGF0aW9u
 X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261210T103000Z
 DTEND:20261210T120000Z
-DTSTAMP:20261207T064508Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-12-10-stunde3@bfe-klassenkalender
-SEQUENCE:2
-DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
-LAST-MODIFIED:20261207T064508Z
+SEQUENCE:3
+DESCRIPTION:Hinweis laut Stundenplan:\nG. Lienemann\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.d
+ e
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpMSUVOCgpUYWdlc2hpbnd
+ laXMgbGF1dCBQbGFuIChrZWluZSBlaWdlbmUgVmVyYW5zdGFsdHVuZyk6Ckhvc3BpdGF0aW9u
 X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261210T123000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261207T064508Z
+DTSTAMP:20261207T084939Z
 UID:hve261-2026-12-10-stunde4@bfe-klassenkalender
-SEQUENCE:2
-DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
-LAST-MODIFIED:20261207T064508Z
+SEQUENCE:3
+DESCRIPTION:Hinweis laut Stundenplan:\nG. Lienemann\n\nTageshinweis laut P
+ lan (keine eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.d
+ e
+LAST-MODIFIED:20261207T084939Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-SOURCE-NOTES:SGlud2VpcyBsYXV0IFN0dW5kZW5wbGFuOgpMSUVOCgpUYWdlc2hpbnd
+ laXMgbGF1dCBQbGFuIChrZWluZSBlaWdlbmUgVmVyYW5zdGFsdHVuZyk6Ckhvc3BpdGF0aW9u
 X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
