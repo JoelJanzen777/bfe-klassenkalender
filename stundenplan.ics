@@ -1440,53 +1440,57 @@ BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261207T063000Z
 DTEND:20261207T080000Z
-DTSTAMP:20261207T063745Z
+DTSTAMP:20261207T064508Z
 UID:hve261-2026-12-07-stunde1@bfe-klassenkalender
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation
-LAST-MODIFIED:20261207T063745Z
+ ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
+LAST-MODIFIED:20261207T064508Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261207T083000Z
 DTEND:20261207T100000Z
-DTSTAMP:20261207T063745Z
+DTSTAMP:20261207T064508Z
 UID:hve261-2026-12-07-stunde2@bfe-klassenkalender
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation
-LAST-MODIFIED:20261207T063745Z
+ ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
+LAST-MODIFIED:20261207T064508Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261207T103000Z
 DTEND:20261207T120000Z
-DTSTAMP:20261207T063745Z
+DTSTAMP:20261207T064508Z
 UID:hve261-2026-12-07-stunde3@bfe-klassenkalender
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation
-LAST-MODIFIED:20261207T063745Z
+ ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
+LAST-MODIFIED:20261207T064508Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261207T123000Z
 DTEND:20261207T140000Z
-DTSTAMP:20261207T063745Z
+DTSTAMP:20261207T064508Z
 UID:hve261-2026-12-07-stunde4@bfe-klassenkalender
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation
-LAST-MODIFIED:20261207T063745Z
+ ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
+LAST-MODIFIED:20261207T064508Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:F. Hartig – fk1u
@@ -1588,53 +1592,57 @@ BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261210T063000Z
 DTEND:20261210T080000Z
-DTSTAMP:20261207T063745Z
+DTSTAMP:20261207T064508Z
 UID:hve261-2026-12-10-stunde1@bfe-klassenkalender
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation
-LAST-MODIFIED:20261207T063745Z
+ ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
+LAST-MODIFIED:20261207T064508Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261210T083000Z
 DTEND:20261210T100000Z
-DTSTAMP:20261207T063745Z
+DTSTAMP:20261207T064508Z
 UID:hve261-2026-12-10-stunde2@bfe-klassenkalender
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation
-LAST-MODIFIED:20261207T063745Z
+ ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
+LAST-MODIFIED:20261207T064508Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261210T103000Z
 DTEND:20261210T120000Z
-DTSTAMP:20261207T063745Z
+DTSTAMP:20261207T064508Z
 UID:hve261-2026-12-10-stunde3@bfe-klassenkalender
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation
-LAST-MODIFIED:20261207T063745Z
+ ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
+LAST-MODIFIED:20261207T064508Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:S. Meinders – Systemübergreifende Geräteintegration
 DTSTART:20261210T123000Z
 DTEND:20261210T140000Z
-DTSTAMP:20261207T063745Z
+DTSTAMP:20261207T064508Z
 UID:hve261-2026-12-10-stunde4@bfe-klassenkalender
-SEQUENCE:1
+SEQUENCE:2
 DESCRIPTION:Hinweis laut Stundenplan:\nLIEN\n\nTageshinweis laut Plan (kei
- ne eigene Veranstaltung):\nHospitation
-LAST-MODIFIED:20261207T063745Z
+ ne eigene Veranstaltung):\nHospitation\n\nE-Mail: s.meinders@bfe.de
+LAST-MODIFIED:20261207T064508Z
 LOCATION:Raum 522
 X-BFE-COURSE:MEINsg1u
+X-BFE-TEACHER-EMAIL:s.meinders@bfe.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Huck – Erneuerbare Energien
